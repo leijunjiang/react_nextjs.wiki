@@ -2,7 +2,7 @@
 # React 
 ## Login
 
-```
+```typescript
 import { Link } from 'react-router-dom';
 import Auth from './Auth';
 import { Link as MuiLink } from '@mui/material';
